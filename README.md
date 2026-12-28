@@ -2,7 +2,7 @@
 
 ## انتشار دموی کارفرما
 
-[راه‌اندازی دمو روی Render](https://render.com/deploy?repo=https://github.com/alifarajolah/golnarges-wholesale)
+[راه‌اندازی دمو روی Render](https://render.com/deploy?repo=https://github.com/alifarajolah/Golnarges_demo)
 
 پس از ورود به Render، دسترسی به همین مخزن را بدهید و Blueprint را اجرا کنید. پس از نمایش وضعیت `Live`، نشانی عمومی سرویس را برای کارفرما بفرستید. رمز مدیر در بخش Environment سرویس ساخته می‌شود.
 
